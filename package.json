@@ -1,0 +1,11 @@
+{
+   "name": "toggle-password",
+   "version": "1.0.0",
+   "description": "Password Toggle Project",
+   "scripts": {
+      "start": "npx http-server toggle-password -p 8080"
+   },
+   "dependencies": {
+      "http-server": "^14.1.1"
+   }
+}
